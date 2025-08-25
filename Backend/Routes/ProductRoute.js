@@ -1,0 +1,11 @@
+const express = require("express");
+const app = express();
+const router = express.Router();
+const ProductController = require("../Controllers/ProductsController");
+router.post("/uploaddata", ProductController.firsttimeupload);
+router.get("/get-products", ProductController.getproducts);
+router.get("/home-products", ProductController.Homeproducts);
+router.get("/best-seller", ProductController.BestSeller);
+router.get("/filter-collection", ProductController.collections);
+router.get("/single-product/:id",ProductController.SingleProduct);
+module.exports = router;

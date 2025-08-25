@@ -1,0 +1,10 @@
+const express = require("express");
+const app = express();
+const router = express.Router();
+const AuthController = require("../Controllers/AuthController");
+router.post("/signup", AuthController.signup);
+router.post("/login", AuthController.login);
+router.post("/send-otp", AuthController.sendOTP);
+router.post("/verify-otp", AuthController.verifyOTP);
+router.post("/update-password", AuthController.resetPassword);
+module.exports = router;
