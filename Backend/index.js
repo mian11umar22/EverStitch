@@ -18,10 +18,10 @@ const ContactRoute = require("./Routes/ContactRoute");
 const AuthRoute = require("./Routes/AuthRoute");
 const OrderRoute = require("./Routes/OrderRoute");
 
-app.use("/api", ProductRoute);
-app.use("/api", ContactRoute);
-app.use("/api", AuthRoute);
-app.use("/api", OrderRoute);
+app.use("/", ProductRoute);
+app.use("/", ContactRoute);
+app.use("/", AuthRoute);
+app.use("/", OrderRoute);
 
 // db connection (cached for serverless)
 let isConnected = false;
